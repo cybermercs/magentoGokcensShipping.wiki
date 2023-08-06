@@ -14,3 +14,11 @@
 
  
 ![image](https://github.com/cybermercs/magentoGokcensShipping/assets/24923362/86658d79-494b-4b19-8a29-c173e702182e)
+
+4) Shipping List
+
+![image](https://github.com/cybermercs/magentoGokcensShipping/assets/24923362/f128ab30-16d6-470a-a1e9-dcd1c5a61033)
+
+5) Shipping Order Summary
+
+![image](https://github.com/cybermercs/magentoGokcensShipping/assets/24923362/85326ac2-7d87-4974-bd65-3ac46fdedc8b)
